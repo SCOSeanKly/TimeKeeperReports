@@ -178790,5 +178790,231 @@
     "id": "888A6EF2-A5DE-4DDF-B194-5E52C21D3357",
     "timestamp": "2026-11-30T10:59:23Z",
     "type": "Break End"
+  },
+  {
+    "employeeId": "F0064293-8B19-496C-979F-E3265BEFD5C9",
+    "id": "C4F4E80D-EC1A-48DA-8182-0BCDB112E6F1",
+    "timestamp": "2026-11-30T13:30:18Z",
+    "type": "Lunch Start"
+  },
+  {
+    "employeeId": "2D3EC73F-366E-466C-8516-C0AF231C271E",
+    "id": "CB64046B-E2BD-47A0-8F0E-0BA9D67370A7",
+    "timestamp": "2026-11-30T13:30:29Z",
+    "type": "Lunch Start"
+  },
+  {
+    "employeeId": "2D3EC73F-366E-466C-8516-C0AF231C271E",
+    "id": "68C38D2F-B2BA-4940-87A3-200DAE69F963",
+    "timestamp": "2026-11-30T13:30:35Z",
+    "type": "Lunch End"
+  },
+  {
+    "employeeId": "8328C48C-97D6-4E14-BE85-BB8763817CF8",
+    "id": "E529DB20-A397-4CA9-943D-B645F946AF8F",
+    "timestamp": "2026-11-30T13:30:45Z",
+    "type": "Lunch Start"
+  },
+  {
+    "employeeId": "83F0962E-D531-4F32-952D-F84DE2EDD27F",
+    "id": "C401ACE2-11FE-4D41-B33D-02987654D9CC",
+    "timestamp": "2026-11-30T13:31:37Z",
+    "type": "Lunch Start"
+  },
+  {
+    "employeeId": "337733FA-A522-41C0-9B46-2A6B5A1D00F9",
+    "id": "DCA91B8C-1D13-4EAB-B997-C681A2B22263",
+    "timestamp": "2026-11-30T13:35:32Z",
+    "type": "Lunch Start"
+  },
+  {
+    "employeeId": "CCB8E18E-1ED3-4A1E-9204-5A5E61D70B53",
+    "id": "314A99FE-15CC-495F-ABCB-1466C3854017",
+    "timestamp": "2026-11-30T13:36:04Z",
+    "type": "Lunch Start"
+  },
+  {
+    "employeeId": "3C4C3205-2DFC-4646-9AB9-49F73AD47A6A",
+    "id": "464C21D6-FBEB-4459-AACE-81C27068A59D",
+    "timestamp": "2026-11-30T13:37:24Z",
+    "type": "Lunch Start"
+  },
+  {
+    "employeeId": "D56675E7-D446-4F6D-BC07-06072C9146BE",
+    "id": "4AD7B262-C8C5-462F-93AE-2401129B0014",
+    "timestamp": "2026-11-30T13:37:52Z",
+    "type": "Lunch Start"
+  },
+  {
+    "employeeId": "F0064293-8B19-496C-979F-E3265BEFD5C9",
+    "id": "2EB477C4-0C98-4738-B4F2-7044FA0FC9EC",
+    "timestamp": "2026-11-30T13:58:47Z",
+    "type": "Lunch End"
+  },
+  {
+    "employeeId": "8328C48C-97D6-4E14-BE85-BB8763817CF8",
+    "id": "44E45692-B94F-49CB-8E32-BDDF8E9CCBB6",
+    "timestamp": "2026-11-30T14:00:14Z",
+    "type": "Lunch End"
+  },
+  {
+    "employeeId": "337733FA-A522-41C0-9B46-2A6B5A1D00F9",
+    "id": "C528F7AA-2DCC-4328-8451-44F0B9D6FC68",
+    "timestamp": "2026-11-30T14:01:19Z",
+    "type": "Lunch End"
+  },
+  {
+    "employeeId": "83F0962E-D531-4F32-952D-F84DE2EDD27F",
+    "id": "67B89B23-7CD6-402F-B4B4-C31F35ECA91A",
+    "timestamp": "2026-11-30T14:02:42Z",
+    "type": "Lunch End"
+  },
+  {
+    "employeeId": "D56675E7-D446-4F6D-BC07-06072C9146BE",
+    "id": "53DE6256-7BD0-40D3-A87C-8B897E90ECB0",
+    "timestamp": "2026-11-30T14:02:52Z",
+    "type": "Lunch End"
+  },
+  {
+    "employeeId": "CCB8E18E-1ED3-4A1E-9204-5A5E61D70B53",
+    "id": "C08579F0-41AB-4A1C-940A-93245DDA0FC4",
+    "timestamp": "2026-11-30T14:06:29Z",
+    "type": "Lunch End"
+  },
+  {
+    "employeeId": "3C4C3205-2DFC-4646-9AB9-49F73AD47A6A",
+    "id": "66D77F3D-4681-46C9-868B-9727EC302121",
+    "timestamp": "2026-11-30T14:08:33Z",
+    "type": "Lunch End"
+  },
+  {
+    "employeeId": "57BA9115-ECC7-46ED-B99A-48B11ED17B76",
+    "id": "FDC4708D-CAC8-4E0D-B86C-E0DBAE59700C",
+    "timestamp": "2026-11-30T15:46:15Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "7989DCCC-541E-4746-BAB1-0F703B2039EA",
+    "id": "46B88AF8-D392-43C8-B39A-EB6EA68B38C3",
+    "timestamp": "2026-11-30T15:53:56Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "398A0919-C5D0-4255-903C-4B6713C58D26",
+    "id": "A155FB19-126E-411F-B903-0DCBDCD5F85F",
+    "timestamp": "2026-11-30T16:29:31Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "393F3D1F-F71E-4F88-8619-1CDD9BF9C9C2",
+    "id": "3D1F5B5B-94D2-418E-9B70-A57324F0F5C2",
+    "timestamp": "2026-11-30T16:31:42Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "1C83F600-CACB-4F8B-9709-013DA50099AA",
+    "id": "E27511C4-3819-4AEE-98A8-D65CA15A75D6",
+    "timestamp": "2026-11-30T16:31:50Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "567D60C6-5794-4A5F-8DF8-12561792C78D",
+    "id": "9F2F2135-1F6A-4A15-8D11-206C8366A780",
+    "latitude": 55.32738286302696,
+    "longitude": -4.40675722284861,
+    "timestamp": "2026-11-30T16:32:01Z",
+    "type": "Lunch Start"
+  },
+  {
+    "employeeId": "ABBF1404-78F1-4DB0-A35E-374CD9612909",
+    "id": "0CF61F46-0D7B-4F98-AD8A-11BEE325B5E3",
+    "timestamp": "2026-11-30T16:35:24Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "F0064293-8B19-496C-979F-E3265BEFD5C9",
+    "id": "52A31C00-E36E-418F-BE3E-052C836D3D33",
+    "timestamp": "2026-11-30T16:59:43Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "BC7199E0-4065-4B2C-8863-CCA70D0AE8D3",
+    "id": "1F79CC90-94D6-492D-A712-D1251D88FC04",
+    "timestamp": "2026-11-30T17:00:02Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "3C4C3205-2DFC-4646-9AB9-49F73AD47A6A",
+    "id": "5FABA6FA-7E6B-43B2-9912-BEA9788A8723",
+    "timestamp": "2026-11-30T17:00:41Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "93D01C6D-B38D-48D9-967F-852BD7B856F2",
+    "id": "6AD13CFC-0A13-40D6-86A5-2746BC01BD3D",
+    "timestamp": "2026-11-30T17:01:55Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "CCB8E18E-1ED3-4A1E-9204-5A5E61D70B53",
+    "id": "A728F7CE-E580-4BEF-81C8-6C155C135BD2",
+    "timestamp": "2026-11-30T17:02:57Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "2D3EC73F-366E-466C-8516-C0AF231C271E",
+    "id": "34456D72-6657-4160-91B9-950F0F07E8E2",
+    "timestamp": "2026-11-30T17:03:06Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "83F0962E-D531-4F32-952D-F84DE2EDD27F",
+    "id": "D998AF4F-35FC-470A-82AA-39EC6F3EE908",
+    "timestamp": "2026-11-30T17:03:52Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "567D60C6-5794-4A5F-8DF8-12561792C78D",
+    "id": "7E0D3244-F184-4CE1-80BD-0B9F24A40F29",
+    "latitude": 55.32741013616983,
+    "longitude": -4.406796834765237,
+    "timestamp": "2026-11-30T17:06:54Z",
+    "type": "Lunch End"
+  },
+  {
+    "employeeId": "337733FA-A522-41C0-9B46-2A6B5A1D00F9",
+    "id": "9DB4767A-3460-4F0D-89D2-69709397D504",
+    "timestamp": "2026-11-30T17:07:25Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "BD0902DD-373B-433A-953A-755F88CBF221",
+    "id": "66FD8EFB-3D8A-4746-A9D5-E572D26DDF3E",
+    "timestamp": "2026-11-30T17:17:45Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "7989DCCC-541E-4746-BAB1-0F703B2039EA",
+    "id": "FD95EFD7-9CA1-4A69-BF55-4D786B43DDAD",
+    "timestamp": "2026-11-30T17:29:31Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "D56675E7-D446-4F6D-BC07-06072C9146BE",
+    "id": "7E2A78F7-1915-4B72-9545-BBF7B2166642",
+    "timestamp": "2026-11-30T17:29:41Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "953EA2A7-6C38-4C9B-98AD-A7927077E363",
+    "id": "82CE1C01-0D0C-495A-B2C2-CC265BA8D9F4",
+    "timestamp": "2026-11-30T17:29:58Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "7052DB49-F73F-47F0-9FB3-CF44601A7FC3",
+    "id": "649E5506-128B-41D4-8C7F-A90B47A1B2D1",
+    "timestamp": "2026-11-30T17:30:14Z",
+    "type": "Clock Out"
   }
 ]
