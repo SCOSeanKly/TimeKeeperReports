@@ -179945,5 +179945,35 @@
     "id": "3ACD8301-0BAD-4F30-A254-DEB770C77820",
     "timestamp": "2026-12-02T17:31:34Z",
     "type": "Clock Out"
+  },
+  {
+    "employeeId": "57BA9115-ECC7-46ED-B99A-48B11ED17B76",
+    "id": "3516914E-9E54-47BC-B9F5-DFA9D71D5FC3",
+    "timestamp": "2026-12-02T19:54:15Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "567D60C6-5794-4A5F-8DF8-12561792C78D",
+    "id": "C51296A7-D126-4BFB-98C9-C6AE0A509CBA",
+    "timestamp": "2026-12-02T23:59:00Z",
+    "type": "Auto Clock Out At Midnight"
+  },
+  {
+    "employeeId": "8328C48C-97D6-4E14-BE85-BB8763817CF8",
+    "id": "D7F36A0D-B309-4E60-93BE-E15E651C7D58",
+    "timestamp": "2026-12-02T23:59:00Z",
+    "type": "Auto Clock Out At Midnight"
+  },
+  {
+    "employeeId": "ABBF1404-78F1-4DB0-A35E-374CD9612909",
+    "id": "C6C785C0-7AD8-4DDF-8080-5534C2442B26",
+    "timestamp": "2026-12-02T23:59:00Z",
+    "type": "Auto Clock Out At Midnight"
+  },
+  {
+    "employeeId": "BD0902DD-373B-433A-953A-755F88CBF221",
+    "id": "263458E9-C27C-456B-819C-7FAB54DEA894",
+    "timestamp": "2026-12-02T23:59:00Z",
+    "type": "Auto Clock Out At Midnight"
   }
 ]
