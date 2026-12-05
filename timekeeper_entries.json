@@ -180866,5 +180866,66 @@
     "id": "3F5304DF-F391-473D-B48A-4CF66CBB5B29",
     "timestamp": "2026-12-04T23:59:00Z",
     "type": "Auto Clock Out At Midnight"
+  },
+  {
+    "employeeId": "7989DCCC-541E-4746-BAB1-0F703B2039EA",
+    "id": "8AFA6172-9C20-421D-B79A-283F333E254C",
+    "timestamp": "2026-12-05T07:51:23Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "93D01C6D-B38D-48D9-967F-852BD7B856F2",
+    "id": "64593312-67D4-4343-8C4D-B152D311C8A6",
+    "timestamp": "2026-12-05T07:53:11Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "953EA2A7-6C38-4C9B-98AD-A7927077E363",
+    "id": "2B4F8010-9DE1-4189-912E-2412771DED8F",
+    "timestamp": "2026-12-05T07:53:31Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "398A0919-C5D0-4255-903C-4B6713C58D26",
+    "id": "68F02213-DBA2-4BEF-B8F9-312D21F6D790",
+    "timestamp": "2026-12-05T07:57:33Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "1944DCDA-F1F7-4CE6-BCA0-52C033930491",
+    "id": "96307E9C-A2AC-41A2-A643-A256A308B452",
+    "timestamp": "2026-12-05T08:01:01Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "337733FA-A522-41C0-9B46-2A6B5A1D00F9",
+    "id": "F359E708-85CA-4FB5-9367-47B5A22EA9BF",
+    "timestamp": "2026-12-05T08:01:21Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "3C4C3205-2DFC-4646-9AB9-49F73AD47A6A",
+    "id": "A5E12E95-9A9F-4EDF-9827-BF288F2AC2A5",
+    "timestamp": "2026-12-05T08:08:23Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "83F0962E-D531-4F32-952D-F84DE2EDD27F",
+    "id": "ACDB75FE-0AAC-4A69-A687-29432CAC2EA3",
+    "timestamp": "2026-12-05T08:21:24Z",
+    "type": "Clock In"
+  },
+  {
+    "earlyReason": "Other authorised absence",
+    "employeeId": "93D01C6D-B38D-48D9-967F-852BD7B856F2",
+    "id": "5FAF9A2F-88D4-42A3-ADCA-30F875EB6F6E",
+    "timestamp": "2026-12-05T08:58:50Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "57BA9115-ECC7-46ED-B99A-48B11ED17B76",
+    "id": "93C09422-0252-4474-9A66-49A2AE495ECA",
+    "timestamp": "2026-12-05T11:41:24Z",
+    "type": "Clock In"
   }
 ]
