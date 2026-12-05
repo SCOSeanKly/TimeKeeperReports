@@ -180860,5 +180860,11 @@
     "longitude": -4.38298137375647,
     "timestamp": "2026-12-04T17:28:48Z",
     "type": "Clock Out"
+  },
+  {
+    "employeeId": "567D60C6-5794-4A5F-8DF8-12561792C78D",
+    "id": "3F5304DF-F391-473D-B48A-4CF66CBB5B29",
+    "timestamp": "2026-12-04T23:59:00Z",
+    "type": "Auto Clock Out At Midnight"
   }
 ]
