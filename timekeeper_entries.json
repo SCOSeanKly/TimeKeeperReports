@@ -180978,5 +180978,189 @@
     "id": "53D6B295-E55D-485B-A70B-C47066496594",
     "timestamp": "2026-12-05T14:45:15Z",
     "type": "Clock Out"
+  },
+  {
+    "employeeId": "2D3EC73F-366E-466C-8516-C0AF231C271E",
+    "id": "75A32244-DC09-4A44-B7E8-82B9F9F4FE13",
+    "timestamp": "2026-12-07T07:36:33Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "ABBF1404-78F1-4DB0-A35E-374CD9612909",
+    "id": "D6119CD8-2313-4F80-988E-D8F96DA2991E",
+    "timestamp": "2026-12-07T07:46:15Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "393F3D1F-F71E-4F88-8619-1CDD9BF9C9C2",
+    "id": "8A8BF0D0-2636-4111-9368-4DADFEB38AE3",
+    "timestamp": "2026-12-07T07:54:14Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "1C83F600-CACB-4F8B-9709-013DA50099AA",
+    "id": "3B2CAC3C-5883-4D04-B083-B74898952963",
+    "timestamp": "2026-12-07T07:54:20Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "7052DB49-F73F-47F0-9FB3-CF44601A7FC3",
+    "id": "3CF7F86C-611E-44B2-91FA-1A08172F957A",
+    "timestamp": "2026-12-07T07:55:06Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "F0064293-8B19-496C-979F-E3265BEFD5C9",
+    "id": "7E93032F-B06D-42A5-A5CE-C94765766484",
+    "timestamp": "2026-12-07T07:56:31Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "D56675E7-D446-4F6D-BC07-06072C9146BE",
+    "id": "329E8E20-AF4C-47F8-87C1-DDD1BF46A565",
+    "timestamp": "2026-12-07T07:57:44Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "BC7199E0-4065-4B2C-8863-CCA70D0AE8D3",
+    "id": "D4B36267-C9D2-4E4A-8453-F4583B25EAF2",
+    "timestamp": "2026-12-07T07:57:54Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "398A0919-C5D0-4255-903C-4B6713C58D26",
+    "id": "F44AEDB4-1B67-4AB9-8EF2-4EF3BE788275",
+    "timestamp": "2026-12-07T07:58:27Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "A89B7519-4C5C-4F70-9342-5BBCF890E719",
+    "id": "35BAA86A-E538-4770-8139-2F46F9687371",
+    "timestamp": "2026-12-07T08:03:07Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "29EAE04E-470D-4124-8038-200CCF2D63BC",
+    "id": "A3FE733E-A1AA-4B2D-9712-D850EF30FBB1",
+    "timestamp": "2026-12-07T08:07:19Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "93D01C6D-B38D-48D9-967F-852BD7B856F2",
+    "id": "CB930661-D11B-44B8-BCC7-9A056BEC50A1",
+    "timestamp": "2026-12-07T08:14:38Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "83F0962E-D531-4F32-952D-F84DE2EDD27F",
+    "id": "795E9AFF-62B0-4C2B-B5E2-53F6D9A33D5E",
+    "timestamp": "2026-12-07T08:22:38Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "337733FA-A522-41C0-9B46-2A6B5A1D00F9",
+    "id": "9BE78A44-BAFF-4B0A-87FB-A6FABC03E850",
+    "timestamp": "2026-12-07T08:26:39Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "3C4C3205-2DFC-4646-9AB9-49F73AD47A6A",
+    "id": "E98741D8-EC94-4490-B902-DFA1B725E1ED",
+    "timestamp": "2026-12-07T08:28:11Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "567D60C6-5794-4A5F-8DF8-12561792C78D",
+    "id": "1320A836-106B-410F-99C9-A58821609F50",
+    "latitude": 55.446557853970056,
+    "longitude": -4.269241011459099,
+    "offsiteNote": "Training",
+    "offsiteReason": "other",
+    "timestamp": "2026-12-07T08:29:58Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "CCB8E18E-1ED3-4A1E-9204-5A5E61D70B53",
+    "id": "93835A49-2CCD-49D1-9340-01625DCBFFFB",
+    "timestamp": "2026-12-07T08:33:58Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "A89B7519-4C5C-4F70-9342-5BBCF890E719",
+    "id": "219E669D-0C7B-45EC-9ED0-C57938EE1B72",
+    "timestamp": "2026-12-07T08:39:22Z",
+    "type": "Break Start"
+  },
+  {
+    "employeeId": "A89B7519-4C5C-4F70-9342-5BBCF890E719",
+    "id": "0D1C4173-10E8-4FDE-966D-0E516E9AA70C",
+    "timestamp": "2026-12-07T08:39:26Z",
+    "type": "Break End"
+  },
+  {
+    "employeeId": "953EA2A7-6C38-4C9B-98AD-A7927077E363",
+    "id": "ED56D479-6C3A-4CDF-83E5-E1F8B2E1C0AF",
+    "timestamp": "2026-12-07T08:53:38Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "337733FA-A522-41C0-9B46-2A6B5A1D00F9",
+    "id": "F55D7DB3-B2D2-43C5-A23B-E069EE60A007",
+    "timestamp": "2026-12-07T10:32:09Z",
+    "type": "Break Start"
+  },
+  {
+    "employeeId": "3C4C3205-2DFC-4646-9AB9-49F73AD47A6A",
+    "id": "46CB79D5-B15F-4C6C-8631-BA1CA17CF8B5",
+    "timestamp": "2026-12-07T10:34:21Z",
+    "type": "Break Start"
+  },
+  {
+    "employeeId": "83F0962E-D531-4F32-952D-F84DE2EDD27F",
+    "id": "15A83747-C713-46D7-9B5F-CDBF2FF77E8F",
+    "timestamp": "2026-12-07T10:34:28Z",
+    "type": "Break Start"
+  },
+  {
+    "employeeId": "D56675E7-D446-4F6D-BC07-06072C9146BE",
+    "id": "60A562E5-6D75-4BBC-864E-0FD92F54E62E",
+    "timestamp": "2026-12-07T10:34:35Z",
+    "type": "Break Start"
+  },
+  {
+    "employeeId": "CCB8E18E-1ED3-4A1E-9204-5A5E61D70B53",
+    "id": "33E367EC-9E60-4E30-B701-1508085C5BDA",
+    "timestamp": "2026-12-07T10:35:45Z",
+    "type": "Break Start"
+  },
+  {
+    "employeeId": "337733FA-A522-41C0-9B46-2A6B5A1D00F9",
+    "id": "4239F473-DC4D-438B-8A69-B0088EB06A7C",
+    "timestamp": "2026-12-07T10:46:14Z",
+    "type": "Break End"
+  },
+  {
+    "employeeId": "D56675E7-D446-4F6D-BC07-06072C9146BE",
+    "id": "5B0D5578-E142-4C8F-B2E0-BA53FA498A9D",
+    "timestamp": "2026-12-07T10:49:58Z",
+    "type": "Break End"
+  },
+  {
+    "employeeId": "CCB8E18E-1ED3-4A1E-9204-5A5E61D70B53",
+    "id": "8A1BAC65-6492-475A-B7FF-60B469400D1E",
+    "timestamp": "2026-12-07T10:51:13Z",
+    "type": "Break End"
+  },
+  {
+    "employeeId": "3C4C3205-2DFC-4646-9AB9-49F73AD47A6A",
+    "id": "0D0464E8-AA24-447B-9E2C-27C27D29BDD6",
+    "timestamp": "2026-12-07T10:51:47Z",
+    "type": "Break End"
+  },
+  {
+    "employeeId": "8328C48C-97D6-4E14-BE85-BB8763817CF8",
+    "id": "40CA84D9-A582-4484-9310-0DD8678E56B6",
+    "timestamp": "2026-12-07T10:56:49Z",
+    "type": "Clock In"
   }
 ]
