@@ -181402,5 +181402,17 @@
     "id": "C5AF0199-6C45-4A23-8EEE-FB763D803C1D",
     "timestamp": "2026-12-07T17:33:08Z",
     "type": "Clock Out"
+  },
+  {
+    "employeeId": "57BA9115-ECC7-46ED-B99A-48B11ED17B76",
+    "id": "F5AFC7DF-5864-4CB8-BEE4-CD328677E104",
+    "timestamp": "2026-12-07T19:53:52Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "567D60C6-5794-4A5F-8DF8-12561792C78D",
+    "id": "3C0AB67C-3DA0-4CF4-812C-58D5C66FEB10",
+    "timestamp": "2026-12-07T23:59:00Z",
+    "type": "Auto Clock Out At Midnight"
   }
 ]
