@@ -183420,5 +183420,35 @@
     "id": "A8E4F3B5-DFD1-40E8-94E1-3E3D0FC338F4",
     "timestamp": "2026-12-12T11:42:49Z",
     "type": "Clock In"
+  },
+  {
+    "employeeId": "337733FA-A522-41C0-9B46-2A6B5A1D00F9",
+    "id": "388BA3AC-F10E-458F-8A57-A2B88F8CE664",
+    "timestamp": "2026-12-12T12:58:33Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "7052DB49-F73F-47F0-9FB3-CF44601A7FC3",
+    "id": "9608BEA2-D5CB-41E4-A5C2-AFF7D23921D5",
+    "timestamp": "2026-12-12T12:58:45Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "1944DCDA-F1F7-4CE6-BCA0-52C033930491",
+    "id": "A56D9D29-E008-4CC8-9DB1-3A0B009D0287",
+    "timestamp": "2026-12-12T13:00:17Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "398A0919-C5D0-4255-903C-4B6713C58D26",
+    "id": "CF955BD7-8B4C-4ACF-A9A5-6371CFE00167",
+    "timestamp": "2026-12-12T13:04:37Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "57BA9115-ECC7-46ED-B99A-48B11ED17B76",
+    "id": "5B519F84-A9F4-4F79-BC36-7EB06F163994",
+    "timestamp": "2026-12-12T14:32:27Z",
+    "type": "Clock Out"
   }
 ]
