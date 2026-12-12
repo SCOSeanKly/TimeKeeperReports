@@ -183353,5 +183353,29 @@
     "id": "84062795-D0BE-4370-8583-D80FDC1953FA",
     "timestamp": "2026-12-11T17:30:52Z",
     "type": "Clock Out"
+  },
+  {
+    "employeeId": "57BA9115-ECC7-46ED-B99A-48B11ED17B76",
+    "id": "215D41E2-EC9E-44AC-9C8D-C96DF0C9A923",
+    "timestamp": "2026-12-11T18:24:24Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "29EAE04E-470D-4124-8038-200CCF2D63BC",
+    "id": "2951AB16-E0A9-4D44-9BF5-C8B269AAE537",
+    "timestamp": "2026-12-11T23:59:00Z",
+    "type": "Auto Clock Out At Midnight"
+  },
+  {
+    "employeeId": "8328C48C-97D6-4E14-BE85-BB8763817CF8",
+    "id": "8F95688D-20A2-4D02-9218-FC3ECE112400",
+    "timestamp": "2026-12-11T23:59:00Z",
+    "type": "Auto Clock Out At Midnight"
+  },
+  {
+    "employeeId": "D60E3729-FF6B-49EE-BEA2-02D0FC0E3F53",
+    "id": "E5DC3404-41B6-42C1-B045-BC8CB371D92C",
+    "timestamp": "2026-12-11T23:59:00Z",
+    "type": "Auto Clock Out At Midnight"
   }
 ]
