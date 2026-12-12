@@ -183377,5 +183377,48 @@
     "id": "E5DC3404-41B6-42C1-B045-BC8CB371D92C",
     "timestamp": "2026-12-11T23:59:00Z",
     "type": "Auto Clock Out At Midnight"
+  },
+  {
+    "employeeId": "7052DB49-F73F-47F0-9FB3-CF44601A7FC3",
+    "id": "C992272D-8D11-4089-AABC-2EED7F17305F",
+    "timestamp": "2026-12-12T07:48:41Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "398A0919-C5D0-4255-903C-4B6713C58D26",
+    "id": "B02A33E0-CAC6-4994-A141-CA5176C6CF16",
+    "timestamp": "2026-12-12T07:52:29Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "337733FA-A522-41C0-9B46-2A6B5A1D00F9",
+    "id": "8F4DEC2E-5C04-48EB-A150-BF836AFCB7D8",
+    "timestamp": "2026-12-12T08:02:06Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "BD0902DD-373B-433A-953A-755F88CBF221",
+    "id": "D5219DA1-7D37-44E8-A9A4-67A330B34A78",
+    "timestamp": "2026-12-12T08:02:42Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "1944DCDA-F1F7-4CE6-BCA0-52C033930491",
+    "id": "C4F9D0B6-A108-42E2-9A5A-7DC673CF6211",
+    "timestamp": "2026-12-12T08:08:31Z",
+    "type": "Clock In"
+  },
+  {
+    "earlyReason": "Authorised early finish (manager approved)",
+    "employeeId": "BD0902DD-373B-433A-953A-755F88CBF221",
+    "id": "0459EDC3-3F65-41C6-98BB-2BA73DC7DF09",
+    "timestamp": "2026-12-12T11:32:14Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "57BA9115-ECC7-46ED-B99A-48B11ED17B76",
+    "id": "A8E4F3B5-DFD1-40E8-94E1-3E3D0FC338F4",
+    "timestamp": "2026-12-12T11:42:49Z",
+    "type": "Clock In"
   }
 ]
