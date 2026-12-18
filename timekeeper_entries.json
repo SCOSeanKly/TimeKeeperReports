@@ -184799,5 +184799,11 @@
     "id": "986C2D1D-D617-4619-A159-C5499D39DFEC",
     "timestamp": "2026-12-17T17:31:12Z",
     "type": "Clock Out"
+  },
+  {
+    "employeeId": "567D60C6-5794-4A5F-8DF8-12561792C78D",
+    "id": "5B5323AB-3FA7-43F7-B2AC-0594639DF872",
+    "timestamp": "2026-12-17T23:59:00Z",
+    "type": "Auto Clock Out At Midnight"
   }
 ]
