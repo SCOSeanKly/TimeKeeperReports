@@ -185065,5 +185065,20 @@
     "id": "AB126594-C1A2-4D2F-A0BC-A12229C93681",
     "timestamp": "2026-12-18T17:30:15Z",
     "type": "Clock Out"
+  },
+  {
+    "employeeId": "567D60C6-5794-4A5F-8DF8-12561792C78D",
+    "id": "213D9ABA-53CE-4987-9284-EE88D69D5A45",
+    "lateReason": "Extra Overtime",
+    "latitude": 55.45308801855687,
+    "longitude": -4.264268227012152,
+    "timestamp": "2026-12-18T19:32:18Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "D60E3729-FF6B-49EE-BEA2-02D0FC0E3F53",
+    "id": "15C3F0B0-C0D8-43C0-8C9B-0F1A39DB0CA5",
+    "timestamp": "2026-12-18T23:59:00Z",
+    "type": "Auto Clock Out At Midnight"
   }
 ]
