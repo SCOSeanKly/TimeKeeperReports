@@ -185080,5 +185080,56 @@
     "id": "15C3F0B0-C0D8-43C0-8C9B-0F1A39DB0CA5",
     "timestamp": "2026-12-18T23:59:00Z",
     "type": "Auto Clock Out At Midnight"
+  },
+  {
+    "employeeId": "7989DCCC-541E-4746-BAB1-0F703B2039EA",
+    "id": "55DC39A0-6294-4922-A678-D949CE43D8AF",
+    "timestamp": "2026-12-19T07:50:19Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "BE4E5108-1C7A-4396-BA60-985D0A0D25DC",
+    "id": "B7CEC037-7F10-45FE-A469-FCA53D6FBBEA",
+    "timestamp": "2026-12-19T07:53:33Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "BD0902DD-373B-433A-953A-755F88CBF221",
+    "id": "E4CC6D7D-E57D-488F-832F-D71AEA641A37",
+    "latitude": 55.45018635229715,
+    "longitude": -4.270413452763362,
+    "timestamp": "2026-12-19T07:59:22Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "337733FA-A522-41C0-9B46-2A6B5A1D00F9",
+    "id": "081C8C51-2F13-4F1E-BDA8-672C6D168945",
+    "timestamp": "2026-12-19T08:01:39Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "1944DCDA-F1F7-4CE6-BCA0-52C033930491",
+    "id": "47402FC4-7597-4850-9C04-C15351FD0FDD",
+    "timestamp": "2026-12-19T08:05:34Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "83F0962E-D531-4F32-952D-F84DE2EDD27F",
+    "id": "86F3C382-A223-4600-9D42-7A7B709C74F3",
+    "timestamp": "2026-12-19T08:26:11Z",
+    "type": "Clock In"
+  },
+  {
+    "earlyReason": "Other authorised absence",
+    "employeeId": "83F0962E-D531-4F32-952D-F84DE2EDD27F",
+    "id": "5B9BBDFF-ECDE-409D-ACE9-710FF7BC9416",
+    "timestamp": "2026-12-19T11:02:58Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "57BA9115-ECC7-46ED-B99A-48B11ED17B76",
+    "id": "79678802-5181-4ECD-B174-0731B8DD0E4E",
+    "timestamp": "2026-12-19T11:40:37Z",
+    "type": "Clock In"
   }
 ]
