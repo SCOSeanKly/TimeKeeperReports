@@ -185161,5 +185161,11 @@
     "id": "58F839D4-869F-419B-BA3F-4CAE9E1AD8C2",
     "timestamp": "2026-12-19T15:07:11Z",
     "type": "Clock Out"
+  },
+  {
+    "employeeId": "BD0902DD-373B-433A-953A-755F88CBF221",
+    "id": "81CB0F96-1F95-418B-9B97-3D0FEFCABD63",
+    "timestamp": "2026-12-19T23:59:00Z",
+    "type": "Auto Clock Out At Midnight"
   }
 ]
