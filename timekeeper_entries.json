@@ -185167,5 +185167,15 @@
     "id": "81CB0F96-1F95-418B-9B97-3D0FEFCABD63",
     "timestamp": "2026-12-19T23:59:00Z",
     "type": "Auto Clock Out At Midnight"
+  },
+  {
+    "employeeId": "D60E3729-FF6B-49EE-BEA2-02D0FC0E3F53",
+    "id": "68477DBD-3A8F-44AD-BBA3-D054AB5810B8",
+    "latitude": 55.510541667745834,
+    "longitude": -4.128425586871812,
+    "offsiteNote": "RAD AT GRETNA",
+    "offsiteReason": "callout",
+    "timestamp": "2026-12-21T05:56:15Z",
+    "type": "Clock In"
   }
 ]
