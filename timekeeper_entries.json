@@ -185615,5 +185615,22 @@
     "id": "D122F1F1-99E1-4F5F-9696-78B7362FE0CA",
     "timestamp": "2026-12-22T17:32:29Z",
     "type": "Clock Out"
+  },
+  {
+    "employeeId": "D60E3729-FF6B-49EE-BEA2-02D0FC0E3F53",
+    "id": "39396D0F-F171-4EB7-8E8A-EBF698E3652E",
+    "lateReason": "Forgot to Clock Out",
+    "latitude": 55.45779934089973,
+    "longitude": -4.238812808989836,
+    "originalTimestamp": "2026-12-22T20:54:40Z",
+    "timeAdjusted": true,
+    "timestamp": "2026-12-22T17:34:00Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "57BA9115-ECC7-46ED-B99A-48B11ED17B76",
+    "id": "13616345-89D5-405F-8544-6DA333A164F7",
+    "timestamp": "2026-12-22T19:52:32Z",
+    "type": "Clock Out"
   }
 ]
