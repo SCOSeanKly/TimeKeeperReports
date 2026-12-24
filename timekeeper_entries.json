@@ -185920,5 +185920,123 @@
     "id": "B221907D-AB68-4A95-BBAB-D14D4ABE56E4",
     "timestamp": "2026-12-24T10:55:30Z",
     "type": "Break End"
+  },
+  {
+    "employeeId": "57BA9115-ECC7-46ED-B99A-48B11ED17B76",
+    "id": "64DF27BD-D9B4-418D-98CC-D070120B5FFC",
+    "timestamp": "2026-12-24T13:20:45Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "A89B7519-4C5C-4F70-9342-5BBCF890E719",
+    "id": "B653D802-47CA-409D-BCE4-E2BB620E398D",
+    "timestamp": "2026-12-24T13:30:00Z",
+    "type": "Lunch Start"
+  },
+  {
+    "earlyReason": "Other authorised absence",
+    "employeeId": "398A0919-C5D0-4255-903C-4B6713C58D26",
+    "id": "EAA7A80A-2F44-4157-8528-73B9F9390412",
+    "timestamp": "2026-12-24T13:56:00Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "BE4E5108-1C7A-4396-BA60-985D0A0D25DC",
+    "id": "E5C52121-2279-4C9A-9A97-32C8A454B374",
+    "timestamp": "2026-12-24T13:58:02Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "A89B7519-4C5C-4F70-9342-5BBCF890E719",
+    "id": "EC0988D6-95BD-42F4-9DC4-D244F1BA3804",
+    "timestamp": "2026-12-24T13:58:11Z",
+    "type": "Lunch End"
+  },
+  {
+    "earlyReason": "Authorised early finish (manager approved)",
+    "employeeId": "A89B7519-4C5C-4F70-9342-5BBCF890E719",
+    "id": "B8DA4D5A-F47E-4DE9-82D5-4B387E3510AF",
+    "timestamp": "2026-12-24T13:58:25Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "953EA2A7-6C38-4C9B-98AD-A7927077E363",
+    "id": "47A00D87-9D81-44D8-B4F9-C06EF74870A8",
+    "timestamp": "2026-12-24T13:58:34Z",
+    "type": "Clock Out"
+  },
+  {
+    "earlyReason": "Half-day holiday",
+    "employeeId": "29EAE04E-470D-4124-8038-200CCF2D63BC",
+    "id": "64500FE2-E0DD-4721-8AAA-828E74F46705",
+    "timestamp": "2026-12-24T14:00:59Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "F0064293-8B19-496C-979F-E3265BEFD5C9",
+    "id": "D3DF7C9F-BE8E-4280-8CF7-3491CD1F2ECD",
+    "timestamp": "2026-12-24T14:01:08Z",
+    "type": "Clock In"
+  },
+  {
+    "employeeId": "F0064293-8B19-496C-979F-E3265BEFD5C9",
+    "id": "86F332D8-232F-4D14-95C7-36446BE0392A",
+    "timestamp": "2026-12-24T14:01:13Z",
+    "type": "Clock Out"
+  },
+  {
+    "earlyReason": "Other authorised absence",
+    "employeeId": "ABBF1404-78F1-4DB0-A35E-374CD9612909",
+    "id": "7AA8591B-E6F3-4102-A1DE-55806DBEBC61",
+    "timestamp": "2026-12-24T14:01:24Z",
+    "type": "Clock Out"
+  },
+  {
+    "earlyReason": "Other authorised absence",
+    "employeeId": "93D01C6D-B38D-48D9-967F-852BD7B856F2",
+    "id": "AF1FB752-E6E2-4374-9D58-DA058575A32C",
+    "timestamp": "2026-12-24T14:01:29Z",
+    "type": "Clock Out"
+  },
+  {
+    "earlyReason": "Half-day holiday",
+    "employeeId": "83F0962E-D531-4F32-952D-F84DE2EDD27F",
+    "id": "06A87328-5349-4035-B9B3-46CF59BF9E62",
+    "timestamp": "2026-12-24T14:01:35Z",
+    "type": "Clock Out"
+  },
+  {
+    "earlyReason": "Other authorised absence",
+    "employeeId": "CCB8E18E-1ED3-4A1E-9204-5A5E61D70B53",
+    "id": "1A3D6DD1-268F-416D-8090-E94371A9DF7D",
+    "timestamp": "2026-12-24T14:01:41Z",
+    "type": "Clock Out"
+  },
+  {
+    "earlyReason": "Half-day holiday",
+    "employeeId": "BC7199E0-4065-4B2C-8863-CCA70D0AE8D3",
+    "id": "911BEF7D-0A8A-4BAB-93CA-A096FA1B0EE5",
+    "timestamp": "2026-12-24T14:01:46Z",
+    "type": "Clock Out"
+  },
+  {
+    "earlyReason": "Other authorised absence",
+    "employeeId": "D56675E7-D446-4F6D-BC07-06072C9146BE",
+    "id": "762CC946-2583-4CDE-845F-861EA48DDF17",
+    "timestamp": "2026-12-24T14:04:05Z",
+    "type": "Clock Out"
+  },
+  {
+    "earlyReason": "Authorised early finish (manager approved)",
+    "employeeId": "BD0902DD-373B-433A-953A-755F88CBF221",
+    "id": "0A6AF157-30AF-4384-B199-0DF48055E129",
+    "timestamp": "2026-12-24T14:14:33Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "57BA9115-ECC7-46ED-B99A-48B11ED17B76",
+    "id": "D4E8E7B0-66A9-41BF-B479-DF6E8B0466B4",
+    "timestamp": "2026-12-24T16:12:57Z",
+    "type": "Clock Out"
   }
 ]
