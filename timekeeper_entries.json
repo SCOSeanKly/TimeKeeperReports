@@ -185818,5 +185818,23 @@
     "id": "0D66878B-5749-45F2-B212-5DBE9FF54F0D",
     "timestamp": "2026-12-23T17:32:35Z",
     "type": "Clock Out"
+  },
+  {
+    "employeeId": "57BA9115-ECC7-46ED-B99A-48B11ED17B76",
+    "id": "3561F2A9-31F1-4C8D-B7E6-BE3A4297441B",
+    "timestamp": "2026-12-23T19:53:11Z",
+    "type": "Clock Out"
+  },
+  {
+    "employeeId": "93D01C6D-B38D-48D9-967F-852BD7B856F2",
+    "id": "03B3802D-C8FA-4A0C-A2A1-C0F435D478B1",
+    "timestamp": "2026-12-23T23:59:00Z",
+    "type": "Auto Clock Out At Midnight"
+  },
+  {
+    "employeeId": "BE4E5108-1C7A-4396-BA60-985D0A0D25DC",
+    "id": "17926942-B855-4579-9C51-3A74DFAA1A5D",
+    "timestamp": "2026-12-23T23:59:00Z",
+    "type": "Auto Clock Out At Midnight"
   }
 ]
